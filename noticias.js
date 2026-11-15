@@ -5,6 +5,77 @@
    y fuentes (nombre y url). */
 window.ARTICLES = [
  {
+  "m": "amparo",
+  "titulo": "¿Pierde su defensa si no combatió a tiempo una decisión del juez a mitad del juicio? El criterio obligatorio del Pleno de la Suprema Corte",
+  "resumen": "Al resolver la Contradicción de Criterios 217/2025, el Pleno de la Suprema Corte determinó que no promover un amparo indirecto contra un acto de imposible reparación no impide reclamarlo después en el amparo directo, siempre que haya trascendido a la sentencia y dejado sin defensa a la parte.",
+  "fecha": "15 de noviembre de 2026",
+  "cuerpo": [
+   "Ernesto lleva casi dos años en un juicio civil por un terreno que heredó de su madre. A la mitad del proceso, el juez dictó una decisión que le afectó de inmediato y que, según le explicaron después, pudo combatirse en ese momento con un amparo indirecto. Nadie lo hizo. Hoy la sentencia definitiva le fue desfavorable y Ernesto está convencido de que aquella decisión fue la que inclinó la balanza. ¿Todavía puede reclamarla o la oportunidad se perdió para siempre?",
+   "Del otro lado está Patricia, quien ganó el juicio y quiere que el asunto termine. Para ella sería injusto que, después de tanto tiempo, se discutan otra vez cuestiones que pudieron impugnarse años atrás. Ambos tienen algo de razón, pues los juicios necesitan cerrarse, pero nadie debería perder un caso por una violación que lo dejó sin defensa.",
+   "## Por qué el problema no era sencillo",
+   "El juicio de amparo tiene dos vías. El amparo indirecto se promueve ante un juez de distrito y, de conformidad con el artículo 107, fracción V, de la Ley de Amparo, procede contra actos dentro del juicio cuyos efectos sean de imposible reparación, es decir, los que afectan materialmente derechos sustantivos protegidos por la Constitución y los tratados internacionales. El amparo directo, en cambio, se promueve contra la sentencia definitiva y lo resuelve un tribunal colegiado.",
+   "La duda era si quien no aprovechó la primera vía perdía la segunda. Las extintas Primera y Segunda Salas de la Suprema Corte habían respondido de forma opuesta. Una consideró que no promover el amparo indirecto no impedía cuestionar esos actos después en amparo directo, y la otra sostuvo lo contrario.",
+   "## Lo que resolvió el Pleno",
+   "El 27 de octubre de 2026, al resolver la Contradicción de Criterios 217/2025, el Pleno de la Suprema Corte de Justicia de la Nación determinó como criterio obligatorio que la falta de impugnación de un acto procesal de imposible reparación mediante amparo indirecto no genera preclusión, que es la pérdida del derecho por no ejercerlo a tiempo. Por lo tanto, ese acto puede reclamarse después en el amparo directo, siempre que haya trascendido al resultado de la sentencia definitiva y haya dejado en estado de indefensión a la parte.",
+   "El razonamiento es claro. El Pleno explicó que la ley no establece que los actos de imposible reparación y los que trascienden al fallo sean categorías que se excluyan entre sí. Un mismo acto puede causar un daño inmediato y, además, influir en la sentencia. Asimismo, señaló que el artículo 107, fracción III, inciso a, de la Constitución, en relación con los artículos 170, fracción I, y 172 de la Ley de Amparo, permite combatir en amparo directo las violaciones cometidas durante el procedimiento cuando afectan las defensas de la parte y trascienden al resultado, sin exigir que también hayan dañado por separado un derecho sustantivo. Por ello, los tribunales no pueden agregar requisitos que la ley no prevé.",
+   "## Lo que no cambia",
+   "Este criterio no elimina las demás reglas del amparo directo. El artículo 171 de la Ley de Amparo exige, como regla general, que las violaciones al procedimiento se hayan hecho valer durante el juicio mediante el recurso o medio de defensa que prevea la ley ordinaria, salvo excepciones como los asuntos que afectan a menores de edad, a personas con incapacidad, el estado civil, el orden o la estabilidad de la familia, o a ejidatarios y comuneros. Además, quien reclama debe demostrar que la violación realmente influyó en la sentencia y que lo dejó sin defensa.",
+   "Ahora bien, esta decisión no es una invitación a esperar. Cuando un acto causa un daño inmediato, el amparo indirecto sigue siendo la vía para detenerlo a tiempo.",
+   "## Qué significa para usted en Jalisco",
+   "Por tratarse de una contradicción de criterios resuelta por el Pleno, el criterio obliga a todos los tribunales del país, incluidos los tribunales colegiados que conocen de amparos directos contra sentencias de los juzgados y salas de Jalisco.",
+   "A la fecha de este artículo, la jurisprudencia derivada de esta resolución aún no aparece publicada en el Semanario Judicial de la Federación, por lo que conviene consultar su texto oficial en cuanto se publique.",
+   "## Lo que conviene revisar si su juicio ya terminó",
+   "Si recibió una sentencia desfavorable, reúna la sentencia y la fecha en que le fue notificada, porque el plazo para promover el amparo directo se cuenta a partir de esa notificación. Identifique también las decisiones dictadas durante el juicio que le parezcan injustas y si en su momento se interpusieron los recursos ordinarios contra ellas.",
+   "En De León Cordero Abogados podemos revisar su expediente y orientarle sobre si alguna de esas violaciones puede plantearse en un amparo directo."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Suprema Corte de Justicia de la Nación, comunicado de prensa número 152/2026 de 27 de octubre de 2026",
+    "url": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8575"
+   },
+   {
+    "nombre": "Ley de Amparo, artículos 107, 170, 171 y 172, texto vigente publicado por la Cámara de Diputados con última reforma de 16 de octubre de 2025",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAmp.pdf"
+   }
+  ]
+ },
+ {
+  "m": "masc",
+  "titulo": "¿Se puede arreglar cualquier conflicto con un convenio de mediación? Los límites que confirmó la Suprema Corte",
+  "resumen": "La mediación forma parte del derecho de acceso a la justicia, pero la Ley General de Mecanismos Alternativos de Solución de Controversias y una reciente resolución del Pleno de la Suprema Corte recuerdan que hay decisiones que no pueden quedar en manos del acuerdo entre las partes.",
+  "fecha": "15 de noviembre de 2026",
+  "cuerpo": [
+   "Laura y Andrés deciden separarse después de doce años juntos. Quieren evitar un juicio largo y acuden a mediación. En la primera sesión, Andrés propone algo que a ambos les parece práctico, pues él dejaría la casa a Laura y, a cambio, ella no le pediría pensión para sus dos hijos. ¿Puede firmarse un convenio así si los dos están de acuerdo?",
+   "La pregunta enfrenta dos ideas valiosas. Por un lado, la libertad de las personas para resolver sus propios problemas sin que un juez les imponga una solución. Por el otro, la existencia de derechos que no pertenecen solo a quienes negocian, como los de los hijos, y de cuestiones que la ley reserva a los tribunales.",
+   "## La mediación es un derecho, no un trámite menor",
+   "La Suprema Corte de Justicia de la Nación ha reconocido que los mecanismos alternativos, como la mediación y la conciliación, forman parte del derecho de acceso a la justicia, porque permiten resolver conflictos de manera pacífica, voluntaria y colaborativa. La Ley General de Mecanismos Alternativos de Solución de Controversias, publicada en el Diario Oficial de la Federación el 26 de enero de 2024, recoge esa idea entre sus principios rectores, como la autonomía de la voluntad, la voluntariedad y la legalidad.",
+   "Asimismo, el artículo 98 de esa ley dispone que los convenios que cumplan sus principios y obligaciones, una vez registrados en el Sistema de Convenios, tendrán efectos de cosa juzgada, es decir, la misma firmeza que una sentencia que ya no puede discutirse.",
+   "## Dónde termina el acuerdo",
+   "Ahora bien, esa fuerza tiene límites. El artículo 79 de la misma ley establece que los mecanismos alternativos proceden siempre que se trate de derechos disponibles y renunciables, que no contravengan disposiciones de orden público ni afecten derechos de terceros, niñas, niños y adolescentes. Además, el artículo 97 ordena que los convenios en los que se involucren derechos de niñas, niños y adolescentes, derechos de terceros o de personas en situación de vulnerabilidad sean revisados y validados por el Centro Público de Mecanismos Alternativos de Solución de Controversias.",
+   "Por lo anterior, el convenio que imaginaron Laura y Andrés tendría un problema serio, toda vez que la pensión de los hijos no es un derecho de la madre que ella pueda cambiar por una casa. Es un derecho de los niños, y el interés superior de la niñez es también un principio rector de la ley.",
+   "## Lo que resolvió el Pleno",
+   "El 27 de octubre de 2026, al resolver el Amparo en Revisión 452/2025, el Pleno de la Suprema Corte analizó el caso de una asociación civil que reclamaba que la ley general no regulara de forma específica los conflictos comunitarios, escolares y vecinales, y que además pidió que su propio juicio de amparo se resolviera mediante un mecanismo alternativo.",
+   "El Pleno concluyó que la Constitución facultó al Congreso de la Unión para fijar principios y bases generales en la materia, sin obligarlo a crear un apartado distinto para cada tipo de conflicto, y que la ley sí contiene disposiciones para atender problemas comunitarios y prácticas restaurativas en escuelas y vecindarios. Además, confirmó que no procedía resolver ese amparo por mediación o conciliación, pues determinar si existe una omisión legislativa contraria a la Constitución corresponde a los tribunales y no puede quedar sujeto al acuerdo entre las partes.",
+   "Se trata de una resolución para un caso concreto y el comunicado oficial no la presenta como jurisprudencia. Con todo, su mensaje es útil en Jalisco, porque la ley que interpretó es general y rige en todo el país.",
+   "## La salida que sí funciona",
+   "Nada de esto significa que la mediación no sirva en asuntos familiares. Al contrario, Laura y Andrés pueden acordar con quién vivirán los hijos, cómo convivirán con cada uno, cuánto aportará cada quien y qué pasará con la casa, siempre que el acuerdo proteja a los niños. De conformidad con el artículo 102, los convenios en materia familiar pueden modificarse cuando cambien las circunstancias, en especial en alimentos, guarda y custodia y régimen de convivencias.",
+   "Además, si ya existe un juicio, el artículo 65 obliga a la autoridad judicial a informar a las partes que en cualquier momento antes de la sentencia pueden acudir al Centro Público para resolver su conflicto mediante un convenio.",
+   "## Antes de sentarse a negociar",
+   "Conviene llegar a la mediación con los ingresos y gastos reales de la familia, los documentos de los bienes y una idea clara de lo que cada quien necesita. También conviene revisar el borrador del convenio antes de firmarlo, para asegurarse de que sea válido y de que no se renuncie a derechos que la ley protege.",
+   "En De León Cordero Abogados podemos acompañarle en ese proceso y revisar que su acuerdo sea sólido y respete los derechos de todos."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Suprema Corte de Justicia de la Nación, comunicado de prensa número 152/2026 de 27 de octubre de 2026",
+    "url": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8575"
+   },
+   {
+    "nombre": "Ley General de Mecanismos Alternativos de Solución de Controversias, artículos 6, 65, 79, 97, 98 y 102, texto vigente publicado por la Cámara de Diputados",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMASC.pdf"
+   }
+  ]
+ },
+ {
   "m": "familiar",
   "titulo": "¿Se puede quitar la casa donde viven los hijos porque el papá la regaló a su nueva pareja? Lo que resolvió el Pleno de la Suprema Corte",
   "resumen": "El Pleno de la Suprema Corte estableció que, cuando la casa en la que viven niñas o niños es el medio para cubrir su derecho a la vivienda, el juez debe analizar ese derecho aunque ellos no sean parte del juicio.",
