@@ -5,6 +5,116 @@
    y fuentes (nombre y url). */
 window.ARTICLES = [
  {
+  "m": "mercantil",
+  "titulo": "¿Pierde el juicio contra la aseguradora si no logra probar la cantidad exacta del daño? Lo que resolvió el Pleno de la Suprema Corte",
+  "resumen": "El Pleno de la Suprema Corte estableció en jurisprudencia obligatoria que, en un juicio por incumplimiento de un contrato de seguro, la cantidad exacta de la indemnización no es un elemento de la acción y puede calcularse en la etapa de ejecución cuando el juicio no aporte datos suficientes para fijarla en la sentencia.",
+  "fecha": "22 de noviembre de 2026",
+  "cuerpo": [
+   "Una noche de lluvia intensa, el agua entró a la bodega que Raúl renta en Zapopan para su negocio de muebles y destruyó mercancía y maquinaria. Tenía un seguro vigente, dio aviso y entregó los documentos que le pidieron, pero meses después la aseguradora seguía sin pagar. Raúl decidió demandar, aunque calcular con exactitud cuánto valía lo perdido requería avalúos técnicos que no podía presentar completos. ¿Debe perder el juicio por no demostrar la cantidad precisa, aunque haya probado que tenía póliza y que el siniestro ocurrió?",
+   "La aseguradora también tiene un argumento legítimo. Nadie debería ser condenado a pagar una cifra que no se ha demostrado, y la regla general en los juicios mercantiles es que quien reclama algo debe probarlo. Para el asegurado, en cambio, resulta injusto que una discusión sobre números le cierre la puerta a un derecho que ya acreditó.",
+   "## Por qué la respuesta no era evidente",
+   "De conformidad con el artículo 1194 del Código de Comercio, el que afirma está obligado a probar, de modo que el actor debe probar su acción y el demandado sus excepciones. Con base en esa regla, se llegó a sostener que el monto reclamado formaba parte de lo que el asegurado debía demostrar desde el juicio, y que si no lo lograba su demanda no podía prosperar.",
+   "En el caso que llegó a la Suprema Corte, una empresa demandó a su aseguradora por un siniestro cubierto. El tribunal de apelación condenó a la aseguradora y dejó el cálculo para después, pero un tribunal colegiado ordenó revisar si la empresa había probado el monto. El asunto llegó al Pleno en el amparo directo en revisión 732/2025.",
+   "## El razonamiento del Pleno",
+   "Al resolver ese asunto el 18 de febrero de 2026, el Pleno de la Suprema Corte de Justicia de la Nación sostuvo que, en la acción de cumplimiento de un contrato de seguro, quien reclama debe demostrar dos hechos esenciales, que son la existencia del contrato y la realización del siniestro, además de exhibir los documentos en que funda su reclamo.",
+   "Ahora bien, la cantidad exacta de la indemnización no es un elemento independiente de la acción, sino la traducción en dinero del derecho que nace cuando ocurre el riesgo asegurado. Por ello, si las pruebas permiten calcularla conforme a la póliza y a la ley, el juez debe fijarla en la sentencia. Si en cambio se necesitan valoraciones técnicas especializadas o no hay elementos suficientes, puede dejar su cálculo para la etapa de ejecución, que es la fase posterior a la sentencia en la que se cuantifica y se cobra lo que se ordenó pagar, siempre que establezca las bases para hacerlo.",
+   "El Pleno llegó a esa conclusión a la luz del derecho de acceso a la justicia y de la protección de las personas consumidoras, que reconocen los artículos 17 y 28 de la Constitución.",
+   "## Qué significa para usted en Jalisco",
+   "La tesis se publicó en el Semanario Judicial de la Federación el 16 de octubre de 2026 como jurisprudencia del Pleno, y es de aplicación obligatoria desde el 19 de octubre de 2026 para todos los tribunales del país. Toda vez que los juicios contra aseguradoras se rigen por el Código de Comercio, que es una ley federal, el criterio aplica plenamente a quienes demandan en Jalisco.",
+   "Esto no significa que baste con afirmar que hubo un daño. Conviene aportar desde el juicio todo lo que permita calcular el monto, pues la etapa de ejecución también toma tiempo.",
+   "## Plazos que conviene conocer",
+   "De conformidad con el artículo 66 de la Ley sobre el Contrato de Seguro, el asegurado debe avisar del siniestro tan pronto lo conozca y, salvo disposición en contrario, cuenta con un plazo máximo de cinco días para hacerlo. Además, de conformidad con su artículo 71, el pago vence treinta días después de que la aseguradora recibe los documentos e informaciones que le permiten conocer el fundamento de la reclamación.",
+   "Si la aseguradora no cumple a tiempo, el artículo 276 de la Ley de Instituciones de Seguros y de Fianzas la obliga a pagar una indemnización por mora. Asimismo, la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros puede actuar como conciliadora, lo que en ocasiones permite llegar a un acuerdo sin litigio.",
+   "## Qué conviene reunir",
+   "Si su aseguradora no le ha pagado, reúna la póliza y sus condiciones generales, el aviso del siniestro, la constancia de cuándo entregó los documentos que le pidieron, fotografías, facturas, presupuestos, avalúos y toda la correspondencia con la compañía.",
+   "En De León Cordero Abogados podemos revisar su caso, valorar si conviene una conciliación o un juicio y orientarle sobre la mejor forma de acreditar su reclamo.",
+   "## Criterio de la Suprema Corte",
+   "> Suprema Corte de Justicia de la Nación. Registro digital: 2032770. Instancia: Pleno. Duodécima Época. Materia(s): Constitucional. Tesis: P./J. 202/2026 (12a.). Fuente: Gaceta del Semanario Judicial de la Federación. Libro 14, Octubre de 2026, Tomo III, Volumen 1, página 58. Tipo: Jurisprudencia.",
+   "> CUMPLIMIENTO DE CONTRATO DE SEGURO. EL MONTO DE LA SUERTE PRINCIPAL NO CONSTITUYE UN ELEMENTO DE LA ACCIÓN Y PUEDE CUANTIFICARSE EN LA ETAPA DE EJECUCIÓN CUANDO NO EXISTAN ELEMENTOS SUFICIENTES PARA FIJARLA EN LA SENTENCIA DEFINITIVA.",
+   "> Hechos: Una persona moral demandó a una aseguradora el cumplimiento forzoso del contrato de seguro y, como consecuencia, el pago de una indemnización en cantidad líquida derivada de la actualización de un siniestro cubierto por la póliza. En primera instancia se absolvió a la demandada de las prestaciones reclamadas. En segunda instancia se le condenó al pago de la indemnización correspondiente en favor de la actora, la cual debía cuantificarse en la etapa de ejecución de sentencia.",
+   "> Las partes promovieron amparos directos y el Tribunal Colegiado de Circuito concedió la protección constitucional a la aseguradora para que la autoridad responsable determinara si la actora acreditó o no el elemento constitutivo de su acción, consistente en el monto de la indemnización reclamada. La actora interpuso recurso de revisión.",
+   "> Criterio jurídico: Cuando se ejerce la acción de cumplimiento del contrato de seguro, la demostración de la cantidad líquida que se reclama por concepto de suerte principal no constituye un elemento de la acción, por lo que su determinación puede diferirse a la etapa de ejecución cuando no existan elementos suficientes para fijarla en la sentencia definitiva.",
+   "> Justificación: De la interpretación sistemática de los artículos 1061, 1194, 1328, 1329 y 1330 del Código de Comercio, a la luz del derecho a la tutela judicial efectiva y del derecho a la protección de las personas consumidoras reconocidos en los diversos 17 y 28 constitucionales, se concluye que cuando se ejerce la acción de cumplimiento del contrato de seguro o la de indemnización por riesgo producido, la parte actora debe acreditar los hechos constitutivos de su pretensión, consistentes en la existencia del contrato y la realización del siniestro, así como exhibir los documentos en que se funde y los que tenga a su disposición.",
+   "> Sin embargo, la cantidad líquida reclamada por concepto de indemnización no constituye un elemento autónomo de la acción, sino la concreción económica del derecho indemnizatorio que surge de la actualización del riesgo asegurado.",
+   "> Por ello, cuando del material probatorio se desprendan elementos suficientes para determinar el monto de la indemnización conforme a la póliza y a la legislación aplicable, el órgano jurisdiccional debe cuantificar la condena en la sentencia definitiva. En cambio, cuando se requieran valoraciones técnicas especializadas o no existan elementos suficientes para fijarla durante el juicio, es válido diferir su cuantificación a la etapa de ejecución de sentencia, siempre que se establezcan las bases necesarias para su liquidación."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Semanario Judicial de la Federación, jurisprudencia 202/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2032770",
+    "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2032770"
+   },
+   {
+    "nombre": "Código de Comercio, artículo 1194, texto vigente publicado por la Cámara de Diputados con última reforma de 14 de noviembre de 2025",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf"
+   },
+   {
+    "nombre": "Ley sobre el Contrato de Seguro, artículos 66 y 71, texto vigente publicado por la Cámara de Diputados",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/211.pdf"
+   },
+   {
+    "nombre": "Ley de Instituciones de Seguros y de Fianzas, artículo 276, texto vigente publicado por la Cámara de Diputados con última reforma de 14 de noviembre de 2025",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISF.pdf"
+   },
+   {
+    "nombre": "Ley de Protección y Defensa al Usuario de Servicios Financieros, artículo 60, texto vigente publicado por la Cámara de Diputados",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPDUSF.pdf"
+   }
+  ]
+ },
+ {
+  "m": "civil",
+  "titulo": "¿Pueden usar su fotografía para anunciar un negocio sin pedirle permiso? La protección reforzada que reconoció el Pleno de la Suprema Corte",
+  "resumen": "El Pleno de la Suprema Corte estableció en jurisprudencia que la imagen de una persona privada recibe una protección mayor frente a la libertad de expresión cuando su difusión no se relaciona con un asunto de interés público, criterio que se suma a las reglas del Código Civil de Jalisco sobre los derechos de la personalidad.",
+  "fecha": "22 de noviembre de 2026",
+  "cuerpo": [
+   "Lucía celebró el cumpleaños de su hija en un salón de eventos de Guadalajara. Semanas después descubrió que el salón usaba una fotografía de ella y de su familia en sus anuncios en redes sociales. Nadie le pidió permiso. ¿Puede exigir que la retiren y que la indemnicen, o el negocio está en libertad de publicar lo que ocurre en sus instalaciones?",
+   "El dueño del salón dirá que la fotografía se tomó en su establecimiento y que la libertad de expresión protege lo que publica. Lucía, por su parte, nunca decidió convertirse en la imagen de una empresa. Ambas posturas tienen algo de razón, y por eso los tribunales deben ponderarlas, es decir, pesar cada derecho según las circunstancias del caso.",
+   "## Dos derechos que se encuentran",
+   "La libertad de expresión y el derecho a la información ocupan un lugar preferente en la Constitución, porque sin ellos no hay debate público. Sin embargo, no son absolutos. Frente a ellos están los derechos de la personalidad, que protegen el honor, la vida privada y la propia imagen.",
+   "En Jalisco, el artículo 31 del Código Civil establece que la exhibición o reproducción por cualquier medio de la imagen o de la voz de una persona, sin su consentimiento y sin un fin lícito conforme a los artículos 6 y 7 de la Constitución, viola los derechos de la personalidad. El artículo 32 aclara que esa prohibición no comprende la imagen o la voz de los servidores públicos cuando actúan en ejercicio o con motivo de su encargo.",
+   "## Lo que resolvió el Pleno",
+   "El caso comenzó cuando un medio de comunicación usó sin autorización la imagen de una persona para promocionar una serie de televisión. La autoridad sancionó al medio, y este alegó en amparo que la ley restringía indebidamente la libertad de expresión. El Pleno resolvió el asunto el 23 de febrero de 2026, en el amparo directo en revisión 2808/2025.",
+   "El Pleno de la Suprema Corte de Justicia de la Nación explicó que una persona privada, por regla general, no se ha colocado voluntariamente frente al público ni tiene las mismas posibilidades de responder que un servidor público o una figura con proyección pública. Por ello, la protección de su imagen tiene una resistencia mayor. La difusión sin consentimiento solo se justifica si contribuye al debate democrático, al escrutinio de las instituciones o al conocimiento de hechos relevantes para la comunidad, y siempre que la intromisión sea proporcional a esa finalidad informativa.",
+   "En cambio, cuando lo publicado solo satisface la curiosidad, el sensacionalismo, el entretenimiento o un interés meramente comercial, deben prevalecer los derechos de la persona afectada. Bajo ese criterio, la balanza tiende a inclinarse a favor de Lucía, pues su fotografía no informa nada de interés público y se usa para vender un servicio, aunque cada caso depende de sus pruebas y de si existió alguna autorización.",
+   "## Qué significa para usted en Jalisco",
+   "La tesis se publicó en el Semanario Judicial de la Federación el 30 de octubre de 2026 como jurisprudencia del Pleno, y es obligatoria para todos los tribunales del país desde el 3 de noviembre de 2026. Aunque el caso surgió de una sanción administrativa, su criterio orienta a los jueces de Jalisco al aplicar el Código Civil del Estado.",
+   "Conviene precisar que el artículo 87 de la Ley Federal del Derecho de Autor, discutido en ese asunto, fue reformado el 14 de mayo de 2026 y hoy se refiere a la imagen de las personas artistas intérpretes o ejecutantes. Por ello, para una persona común en Jalisco, el Código Civil del Estado cobra especial importancia.",
+   "De conformidad con el artículo 1391 de ese Código, la violación de cualquiera de los derechos de la personalidad produce daño moral, que es independiente del daño material, y obliga al responsable a repararlo mediante una indemnización en dinero. Asimismo, el artículo 1394 Bis considera hecho ilícito ofender el honor, atacar la vida privada o la imagen propia de una persona. El monto lo fija el juez conforme a las circunstancias que enumera el artículo 1393.",
+   "## Un acuerdo puede ser la mejor salida",
+   "No todos estos conflictos necesitan un juicio. A veces basta una solicitud formal para que el negocio retire la publicación, y la mediación permite acordar el retiro, una disculpa o una compensación sin años de litigio.",
+   "## Lo que conviene reunir",
+   "Si alguien usa su imagen sin permiso, guarde capturas de pantalla con la fecha, la dirección de la publicación y el nombre de la cuenta. Anote cuándo se tomó la fotografía y si alguna vez autorizó su uso, y evite responder con publicaciones que agraven el conflicto.",
+   "En De León Cordero Abogados podemos analizar su caso y orientarle sobre la forma más conveniente de proteger su imagen.",
+   "## Criterio de la Suprema Corte",
+   "> Suprema Corte de Justicia de la Nación. Registro digital: 2032845. Instancia: Pleno. Duodécima Época. Materia(s): Constitucional. Tesis: P./J. 213/2026 (12a.). Fuente: Gaceta del Semanario Judicial de la Federación. Libro 14, Octubre de 2026, Tomo V, Volumen 1, página 64. Tipo: Jurisprudencia.",
+   "> DERECHO A LA PROPIA IMAGEN. SU PROTECCIÓN EN EL CASO DE PERSONAS PRIVADAS.",
+   "> Hechos: Una persona solicitó al Instituto Mexicano de la Propiedad Industrial (IMPI) que impusiera a un medio de comunicación la sanción administrativa en materia de comercio prevista en el artículo 231, fracción II, de la Ley Federal del Derecho de Autor, al estimar que utilizó su imagen sin su autorización para la promoción de una serie de televisión.",
+   "> La autoridad administrativa declaró actualizada la infracción. El medio de comunicación acudió al juicio de nulidad, en el que se reconoció la validez de la resolución combatida.",
+   "> Posteriormente, el medio de comunicación promovió amparo directo en el que cuestionó la constitucionalidad de los artículos 87 y 231, fracción II, de la Ley Federal del Derecho de Autor, al considerar que restringen indebidamente las libertades de expresión, de imprenta, y el acceso a la información.",
+   "> El Tribunal Colegiado de Circuito negó el amparo y la parte quejosa interpuso recurso de revisión.",
+   "> Criterio jurídico: Tratándose de personas privadas, el derecho a la propia imagen presenta una resistencia normativa mayor frente a las libertades de expresión, de imprenta, y al derecho de acceso a la información, cuando la difusión de su imagen no se vincula con un asunto de interés público.",
+   "> Justificación: La libertad de expresión, la libertad de imprenta y el derecho de acceso a la información tienen una posición preferente en el orden constitucional por su función estructural en una sociedad democrática. Sin embargo, esa posición preferente no significa que sean absolutos ni que deban prevalecer siempre frente a los derechos de la personalidad.",
+   "> Cuando la difusión involucra la imagen de una persona privada, debe atenderse a que, por regla general, ésta no se ha colocado de forma voluntaria en una esfera de exposición pública ni cuenta con las mismas posibilidades reales de respuesta que una persona servidora pública o con proyección pública.",
+   "> Por ello, la protección de sus derechos de la personalidad, entre ellos, a la propia imagen, presenta una resistencia normativa mayor. En estos casos, la intromisión sólo se justifica constitucionalmente si la difusión contribuye al debate democrático, al escrutinio social de instituciones o al conocimiento de hechos relevantes para la vida comunitaria.",
+   "> En cambio, si el contenido divulgado únicamente satisface curiosidad, sensacionalismo, entretenimiento o un interés meramente comercial, no se actualiza el estándar de protección reforzada de las libertades de expresión e información y deben prevalecer los derechos de la personalidad de la persona afectada.",
+   "> De ahí que, la utilización no consentida de la imagen de una persona privada sólo puede considerarse constitucionalmente preferente cuando exista una conexión acreditable con un asunto de relevancia pública y la intromisión resulte proporcional a la finalidad informativa perseguida."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Semanario Judicial de la Federación, jurisprudencia 213/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2032845",
+    "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2032845"
+   },
+   {
+    "nombre": "Código Civil del Estado de Jalisco, artículos 31, 32, 1391, 1393 y 1394 Bis, texto publicado por el Congreso del Estado con última modificación de 18 de junio de 2026",
+    "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/C%C3%B3digos/Documentos_PDF-C%C3%B3digos/C%C3%B3digo%20Civil%20del%20Estado%20de%20Jalisco-240626.pdf"
+   },
+   {
+    "nombre": "Ley Federal del Derecho de Autor, artículo 87, texto vigente publicado por la Cámara de Diputados con última reforma de 14 de mayo de 2026",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf"
+   }
+  ]
+ },
+ {
   "m": "amparo",
   "titulo": "¿Pierde su defensa si no combatió a tiempo una decisión del juez a mitad del juicio? El criterio obligatorio del Pleno de la Suprema Corte",
   "resumen": "Al resolver la Contradicción de Criterios 217/2025, el Pleno de la Suprema Corte determinó que no promover un amparo indirecto contra un acto de imposible reparación no impide reclamarlo después en el amparo directo, siempre que haya trascendido a la sentencia y dejado sin defensa a la parte.",
