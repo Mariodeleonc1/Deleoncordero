@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://deleoncordero.com.mx/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
-  <url><loc>https://deleoncordero.com.mx/en/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
-  <url><loc>https://deleoncordero.com.mx/materias/amparo/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://deleoncordero.com.mx/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
+  <url><loc>https://deleoncordero.com.mx/en/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority></url>
+  <url><loc>https://deleoncordero.com.mx/materias/amparo/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
   <url><loc>https://deleoncordero.com.mx/materias/derecho-civil/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://deleoncordero.com.mx/materias/derecho-mercantil/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://deleoncordero.com.mx/materias/derecho-mercantil/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
   <url><loc>https://deleoncordero.com.mx/materias/derecho-familiar/</loc><lastmod>2026-11-11</lastmod><priority>0.8</priority></url>
   <url><loc>https://deleoncordero.com.mx/materias/derecho-agrario/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://deleoncordero.com.mx/materias/mediacion/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://deleoncordero.com.mx/noticias/pueden-congelar-su-cuenta-bancaria-por-un-deposito-que-parece/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://deleoncordero.com.mx/noticias/le-pueden-recoger-la-maquinaria-que-compro-a-plazos/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
   <url><loc>https://deleoncordero.com.mx/noticias/vale-el-acuerdo-que-firmo-ante-un-mediador-que-no/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://deleoncordero.com.mx/noticias/le-deben-pagar-la-casa-que-construyo-en-una-parcela/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://deleoncordero.com.mx/noticias/pierde-el-juicio-contra-la-aseguradora-si-no-logra-probar/</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
@@ -35,6 +37,6 @@
   <url><loc>https://deleoncordero.com.mx/noticias/hasta-cuando-se-debe-pagar-la-pension-alimenticia-y-que/</loc><lastmod>2026-10-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://deleoncordero.com.mx/noticias/que-pasa-con-la-parcela-cuando-un-ejidatario-fallece-sin/</loc><lastmod>2026-10-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://deleoncordero.com.mx/noticias/tiene-la-misma-fuerza-un-convenio-de-mediacion-que-una/</loc><lastmod>2026-10-22</lastmod><priority>0.7</priority></url>
-  <url><loc>https://deleoncordero.com.mx/noticias/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://deleoncordero.com.mx/noticias/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
   <url><loc>https://deleoncordero.com.mx/aviso-de-privacidad/</loc><lastmod>2026-11-11</lastmod><priority>0.2</priority></url>
 </urlset>

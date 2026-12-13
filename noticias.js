@@ -5,6 +5,111 @@
    y fuentes (nombre y url). */
 window.ARTICLES = [
 {
+  "m": "amparo",
+  "titulo": "¿Pueden congelar su cuenta bancaria por un depósito que parece sospechoso? El estándar de prueba que fijó el Pleno de la Suprema Corte",
+  "resumen": "El Pleno de la Suprema Corte estableció en jurisprudencia obligatoria qué debe demostrar la Unidad de Inteligencia Financiera antes de incluir a una persona en la lista de personas bloqueadas, y confirmó que el bloqueo puede imponerse sin petición de una autoridad extranjera.",
+  "fecha": "13 de diciembre de 2026",
+  "cuerpo": [
+    "Lucía vendió la camioneta que heredó de su padre y recibió el pago por transferencia. Días después intentó pagar la colegiatura de su hijo con su tarjeta y la operación fue rechazada. En la sucursal le explicaron que su cuenta estaba bloqueada porque la Unidad de Inteligencia Financiera la había incluido en la lista de personas bloqueadas. Lucía no ha cometido ningún delito y todo su dinero está ahí. ¿Puede el Estado congelar sus ahorros sin que un juez lo ordene?",
+    "## Dos intereses que chocan",
+    "Lucía tiene razón al sentirse indefensa, pues de un día para otro perdió el acceso a su patrimonio sin haber sido oída ni vencida en juicio.",
+    "El Estado también tiene una razón poderosa, pues el lavado de dinero se mueve a gran velocidad y, si la autoridad esperara una sentencia, los recursos desaparecerían mucho antes. Por eso la ley permite una medida cautelar, es decir, una medida provisional que congela los recursos mientras se aclara su origen.",
+    "## Lo que dice la ley",
+    "De conformidad con el artículo 116 Bis 2 de la Ley de Instituciones de Crédito, la Secretaría de Hacienda y Crédito Público puede incluir a una persona en la lista de personas bloqueadas cuando cuente con indicios suficientes de que se encuentra relacionada con el financiamiento al terrorismo, con operaciones con recursos de procedencia ilícita o con los delitos asociados con ellos.",
+    "Ese mismo artículo establece la defensa. La persona puede pedir audiencia ante la Unidad de Inteligencia Financiera dentro de los cinco días hábiles siguientes a aquel en que el banco le notificó los fundamentos y las causas de su inclusión. Concedida la audiencia, tiene diez días hábiles para exponer lo que a su interés convenga, ofrecer pruebas y formular alegatos. Después, la Unidad cuenta con quince días hábiles para resolver si procede o no eliminarla de la lista, y esa resolución puede impugnarse en los términos de la Ley Federal de Procedimiento Administrativo.",
+    "## La pregunta que resolvió el Pleno",
+    "Un grupo de senadoras y senadores promovió la acción de inconstitucionalidad 58/2022 contra ese artículo, y una de sus objeciones era la expresión indicios suficientes, que consideraban demasiado vaga.",
+    "El Pleno de la Suprema Corte de Justicia de la Nación lo resolvió el 6 de abril de 2026, con la ponencia de la ministra Loretta Ortiz Ahlf, y no declaró inválida la expresión, sino que le dio un contenido preciso. Conforme a la jurisprudencia 265/2026, la Unidad debe demostrar que la hipótesis de que la persona está vinculada con operaciones ilícitas es la más probable según el expediente, y que prevalece sobre las explicaciones alternativas razonables, como que el dinero tiene un origen lícito o que las operaciones corresponden a la actividad económica declarada. Asimismo, debe reunir la información razonablemente disponible, y un bloqueo apoyado únicamente en un reporte de operación inusual, sin ninguna consulta adicional, no cumple el estándar.",
+    "## Lo que la Corte no concedió",
+    "En la jurisprudencia 267/2026, derivada del mismo asunto, sostuvo que cuando el banco notifica el bloqueo no actúa como autoridad, sino como colaborador, de modo que la defensa debe dirigirse contra la resolución de la Unidad y no contra la institución bancaria. Y al resolver el amparo directo 14/2025, interrumpió las jurisprudencias de la extinta Segunda Sala que exigían, para ciertos bloqueos, una petición expresa de una autoridad extranjera, por lo que hoy la Unidad puede bloquear en ejercicio de sus propias atribuciones.",
+    "## Qué significa para usted en Jalisco",
+    "Estas jurisprudencias son obligatorias para todos los tribunales del país a partir del 14 de diciembre de 2026, y toda vez que interpretan una ley federal, rigen plenamente en Zapopan y en Guadalajara.",
+    "En el caso de Lucía, el bloqueo no se levanta por sí solo, pero tampoco puede sostenerse con un simple depósito fuera de lo habitual. Si demuestra que el dinero proviene de la venta de la camioneta, la Unidad tendrá que explicar con elementos del expediente por qué su versión es menos probable que la sospecha, y si no lo hace, su resolución podrá combatirse y, en su momento, llegar al juicio de amparo.",
+    "## Si su cuenta amaneció bloqueada",
+    "El tiempo es decisivo, pues el plazo para pedir la audiencia es de solo cinco días hábiles. Pida por escrito al banco la notificación con los fundamentos y las causas del bloqueo y anote la fecha en que la recibió.",
+    "Reúna los documentos que expliquen el origen de cada depósito relevante, como contratos, facturas, recibos de nómina y declaraciones de impuestos.",
+    "En De León Cordero Abogados podemos preparar su defensa ante la Unidad de Inteligencia Financiera, revisar si la resolución cumple el estándar que fijó la Suprema Corte y, si es necesario, acompañarle en el juicio de nulidad y en el amparo.",
+    "## Criterio de la Suprema Corte",
+    "> Suprema Corte de Justicia de la Nación. Registro digital: 2033093. Instancia: Pleno. Duodécima Época. Materia(s): Administrativa. Tesis: P./J. 265/2026 (12a.). Fuente: Semanario Judicial de la Federación. Tipo: Jurisprudencia.",
+    "> BLOQUEO DE CUENTAS BANCARIAS. INTERPRETACIÓN DE LA EXPRESIÓN \"INDICIOS SUFICIENTES\" PREVISTA EN EL PRIMER PÁRRAFO DEL ARTÍCULO 116 BIS 2 DE LA LEY DE INSTITUCIONES DE CRÉDITO.",
+    "> Hechos: Diversas personas integrantes de la Cámara de Senadores del Congreso de la Unión promovieron acción de inconstitucionalidad contra el Decreto por el que se reforma la denominación del Título Quinto y se adiciona un Capítulo V al Título Quinto de la Ley de Instituciones de Crédito, publicado el 11 de marzo de 2022, específicamente contra su artículo 116 Bis 2, que regula el procedimiento de inclusión y de defensa de las personas incorporadas en la lista de personas bloqueadas por la Unidad de Inteligencia Financiera (UIF). Consideraron, entre otros puntos, que la expresión \"indicios suficientes\" contenida en ese precepto resulta inconstitucional.",
+    "> Criterio jurídico: La expresión \"indicios suficientes\" contenida en el primer párrafo del artículo 116 Bis 2 de la Ley de Instituciones de Crédito exige que la UIF satisfaga dos condiciones: 1) la hipótesis de vinculación de la persona con operaciones de financiamiento al terrorismo, operaciones con recursos de procedencia ilícita o los delitos asociados con ellos, debe ser la más probable conforme a los elementos que obran en el expediente y prevalecer sobre las explicaciones alternativas razonables en cuanto al origen o destino de los recursos; y 2) la autoridad debe aportar los medios de prueba razonablemente esperables conforme a sus facultades en esa fase administrativa.",
+    "> Justificación: La condición del inciso 1) se satisface mediante dos exigencias: a) los indicios, articulados entre sí, deben apuntar tanto a la existencia de operaciones concretas vinculadas con la persona como a su conexión con una actividad ilícita o con un destino vinculado al terrorismo; b) la autoridad debe identificar y considerar al menos las explicaciones alternativas razonables, esto es, que los recursos tienen origen lícito y que las operaciones responden a la actividad económica declarada de la persona, y explicar, con referencia a los elementos del expediente, por qué la hipótesis de que las operaciones se encuentran vinculadas con el financiamiento al terrorismo, con operaciones con recursos de procedencia ilícita o con los delitos asociados con ellos, resulta más probable que aquélla.",
+    "> Lo que la condición 1) exige, en consecuencia, no es la convicción interna de la autoridad sobre la culpabilidad, sino la prevalencia objetiva de una hipótesis sobre las explicaciones alternativas razonables, controlable a partir del propio expediente.",
+    "> La condición del inciso 2), por su parte, también se satisface mediante dos exigencias: a) la UIF debe allegarse de la información razonablemente disponible y pertinente para corroborar los elementos que sustentan la hipótesis de vinculación ilícita, mediante las fuentes y mecanismos de información que resulten relevantes según la naturaleza de la operación investigada, entre los que se encuentran, los reportes de operaciones inusuales y preocupantes, la consulta a las bases de datos del sistema financiero nacional, los requerimientos de información a instituciones de crédito y los mecanismos de intercambio de información con unidades de inteligencia financiera de otros países, sin que ello exija agotar la totalidad de esas vías en cada caso, lo cual haría inoperante la medida cautelar; b) el expediente administrativo no puede sustentarse en un elemento de prueba aislado. Un bloqueo fundado exclusivamente en un reporte de operación inusual, sin que la autoridad haya realizado siquiera una consulta a sus propias bases de datos para corroborar o descartar la información reportada, no satisface el estándar.",
+    "> Esa exigencia atiende al peso de la evidencia, esto es, a la robustez de la base probatoria en relación con la información que era razonablemente accesible. Sin ella, la autoridad podría construir un expediente formalmente suficiente bajo la condición 1), simplemente omitiendo recabar la información que habría sostenido la hipótesis alternativa, lo que convertiría el estándar en un ejercicio de confirmación unilateral incompatible con los principios de seguridad jurídica y del debido proceso.",
+    "> El deber de motivación opera ex ante, la carga probatoria permanece en la autoridad, la persona gobernada conserva la posibilidad efectiva de controvertir la hipótesis, y el órgano jurisdiccional puede verificar si las dos condiciones y sus cuatro exigencias quedaron cumplidas."
+  ],
+  "fuentes": [
+    {
+      "nombre": "Semanario Judicial de la Federación, jurisprudencia 265/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2033093",
+      "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2033093"
+    },
+    {
+      "nombre": "Semanario Judicial de la Federación, jurisprudencia 267/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2033096",
+      "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2033096"
+    },
+    {
+      "nombre": "Semanario Judicial de la Federación, jurisprudencia 263/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2033092",
+      "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2033092"
+    },
+    {
+      "nombre": "Ley de Instituciones de Crédito, artículo 116 Bis 2, texto vigente publicado por la Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf"
+    }
+  ]
+},
+{
+  "m": "mercantil",
+  "titulo": "¿Le pueden recoger la maquinaria que compró a plazos con un juicio rápido? Lo que exige la ley y confirmó el Pleno de la Suprema Corte",
+  "resumen": "El Pleno de la Suprema Corte confirmó en jurisprudencia obligatoria que, para usar el procedimiento especial de ejecución de una prenda sin transmisión de posesión en créditos de doscientas cincuenta mil Unidades de Inversión o más, ambas partes deben haber ratificado sus firmas ante fedatario.",
+  "fecha": "13 de diciembre de 2026",
+  "cuerpo": [
+    "Ramiro tiene un taller de carpintería en Zapopan. Hace dos años compró a plazos una máquina de corte industrial, y en el contrato quedó pactado que la máquina garantizaría el pago sin dejar de estar en su taller. Una mala temporada lo atrasó en varias mensualidades, y la empresa vendedora acudió al juez para pedir que se la entregaran de inmediato. Ramiro descubrió que solo él había ratificado su firma ante notario. ¿Puede la empresa recuperar la máquina por la vía rápida?",
+    "## Cada parte tiene sus razones",
+    "La empresa vendedora entregó un bien valioso confiando en que, si no le pagaban, podría recuperarlo pronto, y le parece injusto que un trámite de firmas le cierre la puerta.",
+    "Ramiro, por su parte, no niega la deuda, pero sabe que la máquina es su fuente de trabajo y que perderla en pocos días significaría cerrar el taller. Para él, si la ley exige formalidades especiales para un procedimiento tan severo, el acreedor debe cumplirlas.",
+    "## Una garantía que se queda con el deudor",
+    "La prenda sin transmisión de posesión permite garantizar un crédito con bienes muebles que el deudor conserva y sigue usando, como maquinaria, vehículos o inventario. De conformidad con el artículo 365 de la Ley General de Títulos y Operaciones de Crédito, ese contrato debe constar por escrito, y cuando el crédito garantizado sea igual o superior al equivalente de doscientas cincuenta mil Unidades de Inversión, que son una unidad de valor que se actualiza con la inflación, las partes deben ratificar sus firmas ante fedatario.",
+    "## Por qué el procedimiento es tan rápido",
+    "El Código de Comercio regula un procedimiento especial para estos casos. Conforme a sus artículos 1414 Bis 7 y 1414 Bis 8, si la demanda reúne los requisitos, el juez debe admitirla en un plazo no mayor de dos días y ordenar que se requiera de pago al deudor y que, de no pagar, entregue la posesión material de los bienes. El deudor cuenta con cinco días para contestar, y el artículo 1414 Bis 10 limita, por regla general, sus defensas a las que pueda acreditar con documentos. Asimismo, el artículo 1414 Bis 9 dispone que la diligencia de entrega no se suspende por ningún motivo.",
+    "Precisamente porque la vía es tan severa, la ley pide que el documento en que se apoya ofrezca certeza absoluta sobre la voluntad de ambas partes.",
+    "## Lo que resolvió el Pleno",
+    "Un caso como el de Ramiro llegó a la Suprema Corte de Justicia de la Nación como amparo directo en revisión 6798/2024. Las empresas acreedoras sostenían que exigir la ratificación de firmas violaba su derecho de acceso a la justicia. El Pleno lo resolvió el 4 de febrero de 2026, por unanimidad de nueve votos, y de ese asunto derivó la jurisprudencia 277/2026, publicada en el Semanario Judicial de la Federación el 11 de diciembre de 2026.",
+    "La Corte sostuvo que el requisito es constitucional, pues da seguridad jurídica sobre el crédito, los bienes y la vía, y no impide al acreedor cobrar, toda vez que, si las firmas no fueron ratificadas por ambas partes, puede acudir al juicio ordinario.",
+    "## Qué significa para usted en Jalisco",
+    "Se trata de jurisprudencia del Pleno, obligatoria para todos los tribunales del país a partir del 14 de diciembre de 2026. Las leyes que interpretó son federales y las aplican también los jueces de Jalisco en los juicios mercantiles, de modo que el criterio rige plenamente en Zapopan y en Guadalajara.",
+    "En el caso de Ramiro, la empresa no podrá usar la vía rápida, pero la deuda sigue existiendo y podrá reclamarla en un juicio ordinario, que da más oportunidad de defensa. Ese tiempo puede aprovecharse para negociar, pues una reestructura de pagos o un acuerdo alcanzado en mediación suele convenir a ambas partes más que un litigio prolongado.",
+    "## Antes de firmar o de demandar",
+    "Si usted compra a plazos con una garantía de este tipo, conserve una copia completa del contrato, revise quién ratificó las firmas y guarde todos sus comprobantes de pago, porque en este procedimiento las defensas se prueban con documentos.",
+    "Si usted es quien vende o presta, asegúrese de que ambas partes ratifiquen sus firmas cuando el monto lo exija y de inscribir la garantía, pues el artículo 366 de la misma ley dispone que surte efectos contra terceros a partir de su inscripción en el registro.",
+    "En De León Cordero Abogados podemos revisar su contrato, valorar cuál es la vía correcta y acompañarle tanto en la defensa como en una negociación que evite el juicio.",
+    "## Criterio de la Suprema Corte",
+    "> Suprema Corte de Justicia de la Nación. Registro digital: 2033120. Instancia: Pleno. Duodécima Época. Materia(s): Civil. Tesis: P./J. 277/2026 (12a.). Fuente: Semanario Judicial de la Federación. Tipo: Jurisprudencia.",
+    "> PROCEDIMIENTO DE EJECUCIÓN DE GARANTÍA OTORGADA MEDIANTE PRENDA SIN TRANSMISIÓN DE LA POSESIÓN. LOS ARTÍCULOS 1414 BIS 7 DEL CÓDIGO DE COMERCIO Y 365 DE LA LEY GENERAL DE TÍTULOS Y OPERACIONES DE CRÉDITO NO VULNERAN EL DERECHO DE ACCESO A LA JUSTICIA.",
+    "> Hechos: Dos personas morales promovieron procedimiento judicial de ejecución de garantía otorgada mediante prenda sin transmisión de la posesión contra una persona física, en el que reclamaron el cumplimiento forzoso del contrato maestro de compraventa de maquinaria a plazos.",
+    "> En primera instancia se declaró improcedente el procedimiento y se dejaron a salvo los derechos de las actoras. En la apelación se declararon infundados los agravios al considerar que no se reunían los requisitos de procedencia de la vía, porque en términos de los referidos artículos, al documento base de la acción le hacía falta la ratificación de las firmas de las actoras ante fedatario, pues sólo lo hizo el demandado.",
+    "> En el juicio de amparo directo se planteó la violación a los derechos fundamentales de legalidad, a la seguridad jurídica y de acceso efectivo a la justicia reconocidos por los artículos 14, 16 y 17 de la Constitución Política de los Estados Unidos Mexicanos. El tribunal colegiado de circuito negó el amparo, por lo que interpusieron recurso de revisión.",
+    "> Criterio jurídico: Los artículos 1414 Bis 7 del Código de Comercio y 365 de la Ley General de Títulos y Operaciones de Crédito no vulneran el derecho de acceso a la justicia, al exigir como requisito para instar el procedimiento especial que las partes ratifiquen sus firmas ante fedatario, cuando el monto del crédito que se garantiza sea igual o superior al equivalente en moneda nacional a 250,000 Unidades de Inversión (UDIS), ya que lo anterior no impide ni obstaculiza el ejercicio de la acción.",
+    "> Justificación: El requisito mencionado no transgrede el derecho de acceso a la justicia reconocido por el artículo 17 constitucional, porque supera el test de proporcionalidad al ser una medida que: 1) persigue un fin constitucionalmente válido, consistente en otorgar seguridad jurídica en términos del artículo 16 de la Constitución Federal, al dar certeza a las partes sobre el crédito, el tipo de mercancía, los términos en que se fija la garantía y la seguridad de que, ante el reclamo, se puede hacer valer la vía especial; 2) es idónea, porque dota de seguridad jurídica reforzada al dar certeza sobre la existencia de la voluntad de las partes en lo que pactaron y se obligaron, así como la vía en la que deben ejercer sus acciones; 3) es necesaria, en la medida en que sólo limita la procedencia de la vía especial que requiere de mayores requisitos dado el monto del crédito y que sea exigible la entrega de los bienes establecidos en el contrato, ya que con ello se logra el conocimiento cierto de la voluntad de las partes de convenir un crédito cierto, líquido y exigible; y 4) es proporcional frente al derecho de acceso a la justicia, porque no impide el ejercicio de la acción, sino que precisa los requisitos cuando el monto del crédito exceda de 250,000 UDIS y, en caso de incumplirse, se puede acudir al proceso judicial ordinario.",
+    "> Así, la medida legislativa no impide ni obstaculiza el ejercicio de la acción, sino que únicamente determina y aclara cómo debe presentarse el documento base para que proceda la vía especial."
+  ],
+  "fuentes": [
+    {
+      "nombre": "Semanario Judicial de la Federación, jurisprudencia 277/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2033120",
+      "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2033120"
+    },
+    {
+      "nombre": "Código de Comercio, artículos 1414 Bis 7 a 1414 Bis 10, texto vigente publicado por la Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf"
+    },
+    {
+      "nombre": "Ley General de Títulos y Operaciones de Crédito, artículos 365 y 366, texto vigente publicado por la Cámara de Diputados",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTOC.pdf"
+    }
+  ]
+},
+{
   "m": "masc",
   "titulo": "¿Vale el acuerdo que firmó ante un mediador que no está certificado? Lo que resolvió el Pleno de la Suprema Corte",
   "resumen": "El Pleno de la Suprema Corte estableció en jurisprudencia obligatoria que la ley general de la materia no prohíbe la mediación privada con personas no certificadas, aunque los acuerdos alcanzados fuera del sistema institucional tienen solo la fuerza de un contrato.",
