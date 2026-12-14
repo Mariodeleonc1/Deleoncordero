@@ -9,6 +9,7 @@ const load = (f, key) => { const w = {}; new Function('window', fs.readFileSync(
 const AREAS = load('areas.js', 'AREAS');
 const FAQ = load('faq.js', 'FAQ') || {};
 const ARTICLES = load('noticias.js', 'ARTICLES').filter(a => a.cuerpo && a.cuerpo.length);
+const SERVICIOS = load('servicios.js', 'SERVICIOS') || [];
 
 const MSLUG = {amparo:'amparo', civil:'derecho-civil', mercantil:'derecho-mercantil', familiar:'derecho-familiar', agrario:'derecho-agrario', masc:'mediacion'};
 const MTITLE = {
@@ -84,7 +85,7 @@ ${noBox ? '' : `<aside class="box">
 `;
 }
 
-const ORG = {"@type":"LegalService","@id":SITE + '/#despacho',"name":"De León Cordero Abogados","url":SITE + '/',"telephone":"+52 33 3070 0588","email":"asistente@dlcm.mx","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"16:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/profile.php?id=61595817688398"],"address":{"@type":"PostalAddress","streetAddress":"Paseo de los Robles 4099, Colonia San Wenceslao","addressLocality":"Zapopan","addressRegion":"Jalisco","postalCode":"45110","addressCountry":"MX"}};
+const ORG = {"@type":"LegalService","@id":SITE + '/#despacho',"name":"De León Cordero Abogados","url":SITE + '/',"telephone":"+52 33 3070 0588","email":"asistente@dlcm.mx","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"16:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/profile.php?id=61595817688398","https://www.legaltica.com/mx/abogados/de-leon-cordero-martinez/"],"address":{"@type":"PostalAddress","streetAddress":"Paseo de los Robles 4099, Colonia San Wenceslao","addressLocality":"Zapopan","addressRegion":"Jalisco","postalCode":"45110","addressCountry":"MX"}};
 
 function bodyHtml(cuerpo){
   return cuerpo.map(p => p.startsWith('## ') ? `<h2>${esc(p.slice(3))}</h2>` : p.startsWith('> ') ? `<p class="jur">${esc(p.slice(2))}</p>` : `<p>${esc(p)}</p>`).join('\n');
@@ -95,7 +96,7 @@ function card(a){
 function write(rel, html){ const f = path.join(ROOT, rel); fs.mkdirSync(path.dirname(f), {recursive:true}); fs.writeFileSync(f, html); }
 
 // Limpia páginas generadas anteriormente
-for (const dir of ['materias','noticias']) fs.rmSync(path.join(ROOT, dir), {recursive:true, force:true});
+for (const dir of ['materias','noticias','servicios']) fs.rmSync(path.join(ROOT, dir), {recursive:true, force:true});
 
 const urls = [{loc: SITE + '/', lastmod: ARTICLES.length ? ARTICLES.map(a => a.iso).sort().pop() : new Date().toISOString().slice(0,10), pri:'1.0'}];
 // Versión en inglés de la página principal (en/index.html)
@@ -106,12 +107,14 @@ AREAS.forEach(a => {
   const slug = MSLUG[a.id], canonical = `${SITE}/materias/${slug}/`;
   const arts = ARTICLES.filter(x => x.m === a.id);
   const faqs = FAQ[a.id] || [];
+  const servs = SERVICIOS.filter(x => x.m === a.id);
   const content = `<div class="body">
 <p>${esc(a.d)}</p>
 <h2>Asuntos que atendemos</h2>
 </div>
 <ul class="list">${a.l.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
 ${faqs.length ? `<section class="faq"><h2>Preguntas frecuentes</h2>${faqs.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
+${servs.length ? `<section class="related"><h2>Servicios en Zapopan</h2><ul>${servs.map(x => `<li><a href="/servicios/${x.slug}/">${esc(x.title)}</a></li>`).join('')}</ul></section>` : ''}
 ${arts.length ? `<section class="related"><h2>Artículos sobre ${esc(a.short.toLowerCase())}</h2><div class="cards">${arts.map(card).join('')}</div></section>` : ''}`;
   write(`materias/${slug}/index.html`, page({
     title: `${MTITLE[a.id]} | De León Cordero Abogados`,
@@ -122,6 +125,38 @@ ${arts.length ? `<section class="related"><h2>Artículos sobre ${esc(a.short.toL
     content
   }));
   urls.push({loc: canonical, lastmod: arts.length ? arts.map(x => x.iso).sort().pop() : urls[0].lastmod, pri:'0.8'});
+});
+
+// Páginas de servicio por ciudad
+function richHtml(cuerpo){
+  let out = '', ul = [];
+  const flush = () => { if (ul.length) { out += `<ul>${ul.map(x => `<li>${esc(x)}</li>`).join('')}</ul>\n`; ul = []; } };
+  cuerpo.forEach(p => { if (p.startsWith('- ')) { ul.push(p.slice(2)); return; } flush(); out += p.startsWith('## ') ? `<h2>${esc(p.slice(3))}</h2>\n` : p.startsWith('> ') ? `<p class="jur">${esc(p.slice(2))}</p>\n` : `<p>${esc(p)}</p>\n`; });
+  flush(); return out;
+}
+SERVICIOS.forEach(v => {
+  const canonical = `${SITE}/servicios/${v.slug}/`, area = areaOf(v.m);
+  const jurArt = v.jurDe ? ARTICLES.find(x => x.titulo.includes(v.jurDe)) : null;
+  const jurIdx = jurArt ? jurArt.cuerpo.findIndex(p => p.startsWith('> ')) : -1;
+  const jur = jurIdx > 0 ? jurArt.cuerpo.slice(jurIdx - 1).filter(p => !p.startsWith('## ')) : [];
+  const arts = ARTICLES.filter(x => x.m === v.m).slice(0, 4);
+  const content = `<article class="body">
+${richHtml(v.cuerpo)}${jur.length ? `<h2>Criterio de la Suprema Corte</h2>\n${richHtml(jur)}` : ''}
+</article>
+<section class="faq"><h2>Preguntas frecuentes</h2>${v.faqs.map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>
+<section class="related"><h2>Siga leyendo</h2><ul><li><a href="/materias/${MSLUG[v.m]}/">${esc(MTITLE[v.m])}</a></li>${arts.map(o => `<li><a href="/noticias/${o.slug}/">${esc(o.titulo)}</a></li>`).join('')}</ul></section>`;
+  write(`servicios/${v.slug}/index.html`, page({
+    title: `${v.title} | De León Cordero Abogados`,
+    description: `${v.s} Despacho en Paseo de los Robles 4099, Zapopan, Jalisco. Teléfono 33 3070 0588.`,
+    canonical, current:'materias', ogImage: `${SITE}/img/og/${v.m}-2.jpg`,
+    jsonld: {"@context":"https://schema.org","@graph":[
+      {"@type":"Service","name":v.title,"serviceType":v.title,"description":v.s,"areaServed":[{"@type":"City","name":"Zapopan"},{"@type":"City","name":"Guadalajara"},{"@type":"State","name":"Jalisco"}],"provider":ORG,"url":canonical},
+      {"@type":"FAQPage","url":canonical,"mainEntity":v.faqs.map(f => ({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))},
+      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":SITE + '/'},{"@type":"ListItem","position":2,"name":area.t,"item":`${SITE}/materias/${MSLUG[v.m]}/`},{"@type":"ListItem","position":3,"name":v.title,"item":canonical}]}]},
+    hero: `<p class="eyebrow"><i class="dia"></i>${esc(area.short)}</p><h1>${esc(v.title)}</h1><p class="lead">${esc(v.s)}</p>`,
+    content
+  }));
+  urls.push({loc: canonical, lastmod: new Date().toISOString().slice(0,10), pri:'0.9'});
 });
 
 // Artículos
