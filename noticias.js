@@ -4,6 +4,129 @@
    cuerpo (párrafos; los que empiezan con "## " son subtítulos y con "> " son transcripciones de jurisprudencia)
    y fuentes (nombre y url). */
 window.ARTICLES = [
+ {
+  "m": "familiar",
+  "titulo": "¿Puede la pareja de unión libre pedir una pensión a la herencia de quien murió? Lo que resolvió el Pleno de la Suprema Corte",
+  "resumen": "El Pleno de la Suprema Corte resolvió en jurisprudencia obligatoria que la persona concubina que sobrevive puede reclamar una pensión compensatoria a la sucesión de su pareja, aunque también tenga derecho a heredar.",
+  "fecha": "27 de diciembre de 2026",
+  "cuerpo": [
+   "Rosa vivió dieciocho años con Ernesto sin casarse. Ella dejó su empleo para atender la casa, mientras Ernesto trabajaba y compraba a su nombre los bienes de la familia. Ernesto murió sin testamento. Los hijos de su primer matrimonio sostienen que cualquier obligación de apoyar a Rosa terminó con la muerte de su padre y que, además, ella ya recibirá una parte de la herencia. ¿Tiene Rosa derecho a algo más?",
+   "## Dos razones que pesan",
+   "Los hijos tienen un argumento serio, pues la obligación de dar alimentos es personal, y la ley suele decir que se extingue cuando muere quien debía pagarlos. También es cierto que Rosa no queda desamparada, porque la ley la llama a heredar.",
+   "Rosa, por su parte, entregó casi dos décadas de trabajo doméstico que nadie le pagó. Ella se pregunta si ese desequilibrio queda sin reparar solo porque la relación terminó con la muerte de su pareja y no con una separación.",
+   "## El caso que llegó al Pleno",
+   "Ese fue exactamente el dilema del amparo directo 13/2023, que el Pleno de la Suprema Corte de Justicia de la Nación resolvió el 28 de enero de 2026, por mayoría de siete votos, con la ponencia de la ministra Loretta Ortiz Ahlf. Una mujer concubina reclamó a la sucesión de su pareja una pensión compensatoria, y el tribunal de apelación de Nuevo León se la negó porque la obligación se extingue con la muerte del deudor y porque ella ya era heredera.",
+   "La pregunta era si la sucesión puede ser obligada a pagar esa pensión cuando el concubinato terminó por la muerte y no por voluntad de alguno de ellos.",
+   "## El razonamiento de la Corte",
+   "El Pleno respondió que sí y lo explicó en tres pasos. Primero, la pensión compensatoria remedia la desventaja de quien asumió mayores cargas domésticas, y esa desventaja aparece igual cuando la relación termina por separación que por muerte.",
+   "Segundo, no pagan los herederos con su propio dinero, sino la masa hereditaria, es decir, los bienes que dejó la persona fallecida y que aún no se reparten. Y toda vez que las deudas de la sucesión se pagan antes de dividir la herencia, el albacea debe atender esa pensión antes de la partición.",
+   "Tercero, heredar y recibir una pensión compensatoria son derechos distintos. Tener una parte de la herencia no elimina el desequilibrio que se generó durante la relación, y solo puede tomarse en cuenta al decidir si procede la pensión para subsistir, la que repara la desventaja o ambas, y en qué monto.",
+   "Estos criterios quedaron en las jurisprudencias 244/2026, 245/2026 y 246/2026 del Pleno, que son obligatorias para todos los tribunales del país desde el 7 de diciembre de 2026.",
+   "## Qué significa para usted en Jalisco",
+   "El asunto se resolvió con el código civil de Nuevo León, de modo que no puede trasladarse en automático, pero sus razones pesan en todo el país. En Jalisco, el artículo 2941 del Código Civil del Estado de Jalisco reconoce el derecho a heredar de quien vivió con la persona fallecida como si fuera su cónyuge durante los tres años anteriores a su muerte si tuvieron hijos, o durante cinco años si no los tuvieron, siempre que ambos hayan permanecido libres de matrimonio.",
+   "Asimismo, el artículo 2984 del mismo código dispone que la masa hereditaria está afectada en forma preferente al pago de alimentos a esa pareja cuando esté imposibilitada para trabajar y no tenga bienes propios suficientes. Ahora bien, esa regla atiende solo a la necesidad, mientras que la Suprema Corte reconoció además la vertiente que repara el trabajo del hogar no remunerado, y precisó que los derechos hereditarios no excluyen la pensión. Con esos argumentos, quien vive una situación como la de Rosa puede plantear su reclamación ante un juez de Jalisco, aunque el resultado dependerá de lo que logre probar.",
+   "## La posible solución",
+   "Estos conflictos no siempre requieren una sentencia. Los herederos y la pareja sobreviviente pueden acordar, antes de repartir los bienes, una cantidad o el uso temporal de un inmueble que compense ese desequilibrio, y la mediación ofrece un espacio para hacerlo sin romper por completo la relación familiar.",
+   "## Lo que conviene reunir",
+   "Si usted está en el lugar de Rosa, reúna las pruebas de la vida en común, como actas de nacimiento de los hijos, comprobantes de domicilio y personas que puedan declarar, así como de quién se encargaba del hogar y de los cuidados. Y actúe pronto, pues conviene plantear la reclamación antes de que la herencia se reparta.",
+   "Si usted es heredero, conviene conocer este criterio antes de negarse a conversar. En De León Cordero Abogados podemos revisar su caso, desde cualquiera de las dos posiciones.",
+   "## Criterio de la Suprema Corte",
+   "> Suprema Corte de Justicia de la Nación. Registro digital: 2033060. Instancia: Pleno. Duodécima Época. Materia(s): Civil. Tesis: P./J. 245/2026 (12a.). Fuente: Semanario Judicial de la Federación. Tipo: Jurisprudencia.",
+   "> PENSIÓN COMPENSATORIA EN SUS VERTIENTES ASISTENCIAL Y RESARCITORIA. LA PERSONA CONCUBINA SUPÉRSTITE PUEDE RECLAMARLA A LA SUCESIÓN LEGÍTIMA DEL DE CUJUS (LEGISLACIÓN DEL ESTADO DE NUEVO LEÓN).",
+   "> Hechos: Una persona concubina supérstite demandó de la sucesión intestamentaria el pago de una pensión compensatoria. Seguida la secuela procesal, al resolver el recurso de apelación, se determinó que la pensión era improcedente, porque el artículo 320 Bis II, fracción I, del Código Civil para el Estado de Nuevo León establece que la obligación de brindar dicha pensión se extingue con la muerte de la persona acreedora o deudora, de modo que no es posible reclamar su pago a la sucesión. Además, el pago de la pensión no es transmisible a las personas herederas, por lo que la sucesión no está sujeta a cumplirla. Contra ello, la parte actora promovió juicio de amparo directo que fue atraído por la Suprema Corte de Justicia de la Nación.",
+   "> Criterio jurídico: La persona concubina supérstite puede demandar una pensión compensatoria, en sus vertientes asistencial y resarcitoria, a la sucesión legítima del de cujus, sin que ello implique que en su caso tenga una doble calidad como persona acreedora alimentaria y concubina heredera, ni se vulnere el carácter personalísimo del derecho y obligación alimentaria.",
+   "> Justificación: Las disposiciones sucesorias no pueden exceptuarse de los mandatos constitucionales y convencionales de igualdad sustantiva. Por el contrario, es necesaria su verificación concreta ya que en diversos supuestos se pueden evidenciar o manifestar circunstancias de desigualdad.",
+   "> El derecho de una persona a demandar la pensión compensatoria a cargo de la sucesión legítima es independiente de los derechos patrimoniales o sucesorios que pueda tener. Es decir, el hecho de que una persona tenga derechos sucesorios no anula la posibilidad de acceder a una pensión por tratarse de cuestiones distintas. Tampoco anula el carácter personalísimo de la obligación alimentaria, porque esta se determina a partir de la calidad de concubinos que existió entre el supérstite y el de cujus. Así, la muerte del deudor extingue la obligación únicamente en tanto que ninguna otra persona debe responder por su cumplimiento; sin embargo, cuando se trata de una sucesión legítima, quien responde es la propia masa hereditaria.",
+   "> La obligación señalada no se transfiere a las personas herederas, sino que es la sucesión en sí misma la que responde por su cumplimiento; las primeras, conforme a los artículos 1185 y 1186 del código citado, adquieren derecho a la masa hereditaria como a un patrimonio común mientras no exista división; en consecuencia, pueden disponer del derecho que tienen sobre ella, pero no de las cosas que forman la sucesión. Es decir, la masa hereditaria configura un patrimonio en liquidación, y sólo hasta que se determine –en el proceso sucesorio– qué bienes y derechos deberán adjudicarse a cada persona heredera o legataria es que adquieren derechos.",
+   "> Lo anterior no implica que recaigan en una misma persona las calidades de deudora y de acreedora, pues la personalidad de la sucesión y la de la persona beneficiaria de la pensión compensatoria son distintas, de ahí que, jurídicamente, una misma persona no puede tener dichas calidades simultáneamente. Además, en todo caso, será el albacea quien lleve a cabo la liquidación de la sucesión, donde las deudas a su cargo se pagarán antes de la partición de la herencia entre las personas herederas.",
+   "> PLENO.",
+   "> Amparo directo 13/2023. 28 de enero de 2026. Mayoría de siete votos de las personas Ministras Sara Irene Herrerías Guerra, Irving Espinosa Betanzo, Yasmín Esquivel Mossa, Loretta Ortiz Ahlf, Giovanni Azael Figueroa Mejía, Arístides Rodrigo Guerrero García, quien se separó del párrafo 96 y Presidente Hugo Aguilar Ortiz. Disidentes: María Estela Ríos González y Lenia Batres Guadarrama, quienes formularon voto particular. Ponente: Loretta Ortiz Ahlf. Secretaria: Alehlí Ordóñez Rodríguez.",
+   "> Suprema Corte de Justicia de la Nación. Registro digital: 2033062. Instancia: Pleno. Duodécima Época. Materia(s): Civil. Tesis: P./J. 246/2026 (12a.). Fuente: Semanario Judicial de la Federación. Tipo: Jurisprudencia.",
+   "> PENSIÓN COMPENSATORIA EN SUS VERTIENTES ASISTENCIAL Y RESARCITORIA. SU OTORGAMIENTO CON CARGO A LA MASA HEREDITARIA NO ES INCOMPATIBLE CON CONTAR CON DERECHOS SUCESORIOS.",
+   "> Hechos: Una persona concubina supérstite demandó de la sucesión intestamentaria el pago de una pensión compensatoria. Seguida la secuela procesal, al resolver el recurso de apelación, se determinó que la pensión era improcedente, porque el artículo 320 Bis II, fracción I, del Código Civil para el Estado de Nuevo León establece que la obligación de brindarla se extingue con la muerte de la persona acreedora o deudora, además de que la persona concubina supérstite no quedaría desprotegida, pues en diverso juicio intestamentario ya se le habían reconocido derechos hereditarios. Contra ello, la parte actora promovió juicio de amparo directo que fue atraído por la Suprema Corte de Justicia de la Nación.",
+   "> Criterio jurídico: El reconocimiento de la existencia de un desequilibrio económico que da lugar al otorgamiento de una pensión compensatoria, en sus vertientes asistencial y resarcitoria, no se contrapone con los derechos sucesorios generados por la persona concubina supérstite, ante el fallecimiento de la otra parte.",
+   "> Justificación: A la luz del principio de igualdad en materia sucesoria, en los casos en los que se actualice un desequilibrio económico derivado del fallecimiento de una de las partes y haya lugar a una pensión compensatoria, la evaluación de tal desequilibrio no debe basarse en si la parte acreedora cuenta o no con derechos sucesorios que le permitirán solventar su vida futura. Contar con estos derechos no excluye de la posibilidad de reclamar una pensión con cargo a la masa hereditaria por tratarse de cuestiones y derechos distintos.",
+   "> La desventaja económica y/o la existencia de un costo de oportunidad, generado durante la relación son criterios que deben observarse como presupuestos. Así, en todo caso, el contar o no con otros medios de subsistencia (como los derivados de los derechos sucesorios) deberá evaluarse únicamente al momento de la determinación sobre decretar la vertiente asistencial, la resarcitoria o ambas, así como del monto correspondiente.",
+   "> PLENO.",
+   "> Amparo directo 13/2023. 28 de enero de 2026. Mayoría de siete votos de las personas Ministras Sara Irene Herrerías Guerra, Irving Espinosa Betanzo, Yasmín Esquivel Mossa, Loretta Ortiz Ahlf, Giovanni Azael Figueroa Mejía, Arístides Rodrigo Guerrero García, quien se separó del párrafo 96 y Presidente Hugo Aguilar Ortiz. Disidentes: María Estela Ríos González y Lenia Batres Guadarrama, quienes formularon voto particular. Ponente: Loretta Ortiz Ahlf. Secretaria: Alehlí Ordóñez Rodríguez."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Semanario Judicial de la Federación, jurisprudencia 245/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2033060",
+    "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2033060"
+   },
+   {
+    "nombre": "Semanario Judicial de la Federación, jurisprudencia 244/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2033061",
+    "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2033061"
+   },
+   {
+    "nombre": "Semanario Judicial de la Federación, jurisprudencia 246/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2033062",
+    "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2033062"
+   },
+   {
+    "nombre": "Código Civil del Estado de Jalisco, artículos 2911, 2941 y 2984, texto publicado por el Congreso del Estado de Jalisco con última modificación de 29 de octubre de 2026",
+    "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/C%C3%B3digos/Documentos_PDF-C%C3%B3digos/C%C3%B3digo%20Civil%20del%20Estado%20de%20Jalisco-101226.pdf"
+   }
+  ]
+ },
+ {
+  "m": "civil",
+  "titulo": "¿Cuánto debe pagarse a la familia de quien muere en un accidente? El criterio del Pleno de la Suprema Corte sobre la indemnización",
+  "resumen": "El Pleno de la Suprema Corte declaró constitucional en jurisprudencia obligatoria la regla que calcula la indemnización por muerte o incapacidad conforme a las tablas de la Ley Federal del Trabajo, y explicó por qué no la considera un tope ciego.",
+  "fecha": "27 de diciembre de 2026",
+  "cuerpo": [
+   "Javier cruzaba la avenida cuando lo atropelló una camioneta de reparto. Murió en el lugar. Su esposa, Carmen, se quedó con dos hijos y sin el ingreso que sostenía la casa. Semanas después, la aseguradora de la empresa le ofreció una cantidad calculada con una fórmula fija que no tomaba en cuenta cuánto ganaba Javier ni cuántos años de trabajo le quedaban. ¿Puede la ley poner precio a una vida con una tabla?",
+   "## Dos intereses legítimos",
+   "Carmen siente que la cifra es injusta, pues la pérdida de su familia no se parece a la de ninguna otra y una fórmula igual para todos parece ignorarlo.",
+   "La empresa y su aseguradora también tienen una razón atendible, pues sin reglas objetivas cada juez fijaría montos muy distintos para casos parecidos, y nadie podría saber de antemano cuánto cuesta un riesgo ni cuánto debe asegurarse.",
+   "## Lo que dice la ley",
+   "Quien usa un vehículo responde del daño que cause aunque no haya actuado con culpa, porque la ley considera peligroso por sí mismo un aparato que desarrolla velocidad. A eso se le llama responsabilidad civil objetiva. Así lo disponen el artículo 1913 del Código Civil Federal y, en nuestro estado, el artículo 1427 del Código Civil del Estado de Jalisco, que solo libera al responsable si demuestra culpa o negligencia inexcusable de la víctima, caso fortuito o fuerza mayor.",
+   "Para fijar cuánto debe pagarse, el artículo 1915 del Código Civil Federal remite a la Ley Federal del Trabajo, de modo que el monto se calcula con la Unidad de Medida y Actualización, que es el valor de referencia que sustituyó al salario mínimo para estos cálculos, multiplicada por los días que esa ley señala para cada tipo de daño. En caso de muerte, el artículo 502 de la Ley Federal del Trabajo fija cinco mil días.",
+   "## La pregunta que resolvió el Pleno",
+   "En un caso muy parecido al de Carmen, una viuda demandó a la aseguradora y a la propietaria del vehículo, y un tribunal colegiado declaró inconstitucional esa regla por considerar que imponía un tope automático. La pregunta era si una indemnización calculada con tablas fijas respeta el derecho a una reparación justa.",
+   "El Pleno de la Suprema Corte de Justicia de la Nación resolvió el amparo directo en revisión 7469/2024 el 1 de junio de 2026, por unanimidad de ocho votos, y sostuvo que el artículo 1915 es constitucional. Su razonamiento fue que la remisión a la Ley Federal del Trabajo no es un tope ciego, sino un sistema que permite graduar la reparación según la gravedad del daño, desde una incapacidad parcial, medida con la tabla de valuación de incapacidades, hasta la muerte. De ese modo se logra a la vez certeza en el cálculo y atención al caso concreto.",
+   "Ese criterio quedó en la jurisprudencia 273/2026 del Pleno, obligatoria para todos los tribunales del país desde el 14 de diciembre de 2026.",
+   "## Qué significa en Jalisco",
+   "La jurisprudencia analizó el Código Civil Federal, pero el artículo 1390 del Código Civil del Estado de Jalisco contiene una remisión muy semejante a la Ley Federal del Trabajo, por lo que es previsible que los tribunales locales sigan la misma lógica al cuantificar el daño material por muerte o incapacidad.",
+   "Ahora bien, eso no significa que la tabla sea todo lo que puede reclamarse. De conformidad con el artículo 1391 del código de Jalisco, el daño moral, es decir, el sufrimiento y la afectación a los sentimientos de la familia, es independiente del daño material y se repara con una indemnización propia. Asimismo, los gastos médicos y funerarios que se hayan pagado también forman parte de lo que puede exigirse, según lo que se acredite.",
+   "## La posible solución",
+   "Muchas de estas reclamaciones se resuelven con la aseguradora sin llegar a juicio. Sin embargo, antes de firmar un finiquito conviene saber qué conceptos incluye, porque al aceptarlo podría renunciar a lo que no se pagó. Una negociación bien preparada, o una mediación, puede lograr un acuerdo completo en menos tiempo que un juicio.",
+   "## Lo que conviene hacer",
+   "Reúna el acta de defunción, los documentos de la investigación del accidente, los datos de la póliza y del vehículo, y los comprobantes de gastos médicos y funerarios. Tome en cuenta, además, que el artículo 1411 del Código Civil del Estado de Jalisco establece que la acción para exigir la reparación prescribe en dos años contados desde el día en que se causó el daño.",
+   "En De León Cordero Abogados podemos revisar la oferta que le hicieron, calcular lo que la ley le reconoce y acompañarle en la negociación o en el juicio.",
+   "## Criterio de la Suprema Corte",
+   "> Suprema Corte de Justicia de la Nación. Registro digital: 2033128. Instancia: Pleno. Duodécima Época. Materia(s): Civil, Constitucional. Tesis: P./J. 273/2026 (12a.). Fuente: Semanario Judicial de la Federación. Tipo: Jurisprudencia.",
+   "> RESPONSABILIDAD CIVIL OBJETIVA. EL ARTÍCULO 1915, SEGUNDO PÁRRAFO, DEL CÓDIGO CIVIL FEDERAL ES CONSTITUCIONAL.",
+   "> Hechos: Una persona demandó en la vía ordinaria civil a una empresa aseguradora y a la propietaria del vehículo automotor causante de un accidente, entre otras prestaciones, el pago de una justa indemnización por la muerte de su cónyuge.",
+   "> El juzgado de primera instancia condenó al pago de la responsabilidad civil objetiva. La actora y las codemandadas interpusieron recursos de apelación. La sala calculó la indemnización por muerte con base en la Unidad de Medida y Actualización (UMA) en términos del segundo párrafo del artículo 1915 del Código Civil Federal.",
+   "> La parte actora promovió juicio de amparo directo en el que impugnó la constitucionalidad del citado artículo. El tribunal colegiado de circuito concedió el amparo al declarar inconstitucional dicho precepto, por considerar que la indemnización por muerte o incapacidad debe calcularse automáticamente multiplicando la UMA por lo dispuesto en la Ley Federal del Trabajo, lo cual, a su juicio, genera un tope automático que ignora las circunstancias particulares de cada caso y anula la posibilidad de individualizar la sanción indemnizatoria.",
+   "> La empresa aseguradora interpuso recurso de revisión.",
+   "> Criterio jurídico: El artículo 1915, segundo párrafo, del Código Civil Federal es constitucional, al permitir a la persona juzgadora individualizar la reparación del daño, pues la remisión que realiza a la Ley Federal del Trabajo la faculta para determinar el grado de la reparación y atender al tipo de afectación sufrida por la víctima en cada caso.",
+   "> Justificación: El precepto mencionado dispone que la determinación del grado de la reparación se efectuará según lo dispuesto por la Ley Federal del Trabajo. Tal remisión no es sólo referencial, sino funcional, pues incorpora al ámbito civil un sistema normativo que clasifica y cuantifica el daño corporal de manera diferenciada.",
+   "> Así, la persona juzgadora puede identificar el tipo de afectación: incapacidad parcial, incapacidad total permanente o muerte y, en los supuestos de incapacidad parcial, aplicar el porcentaje correspondiente conforme a la tabla de valuación de incapacidades y a los artículos 492, 493, 495 y 502 de dicho ordenamiento laboral.",
+   "> De esta manera, el sistema permite una graduación progresiva del monto indemnizatorio que oscila desde supuestos de menor afectación hasta los de mayor gravedad, como la muerte. En consecuencia, la remisión normativa cumple una doble función: 1) garantiza objetividad y certeza en la cuantificación al apoyarse en tablas legales predeterminadas; y 2) asegura la individualización del daño al permitir que se ajuste a las particularidades del caso concreto en función de la gravedad de la lesión, atendiendo en todo momento al derecho a la reparación integral del daño.",
+   "> PLENO.",
+   "> Amparo directo en revisión 7469/2024. 1 de junio de 2026. Unanimidad de ocho votos de las personas Ministras Sara Irene Herrerías Guerra, Irving Espinosa Betanzo, María Estela Ríos González, Yasmín Esquivel Mossa, Loretta Ortiz Ahlf, Giovanni Azael Figueroa Mejía, Arístides Rodrigo Guerrero García y Presidenta en funciones Lenia Batres Guadarrama. Ausente: Presidente Hugo Aguilar Ortiz. Ponente: Yasmín Esquivel Mossa. Secretaria: Mónica Jaimes Gaona."
+  ],
+  "fuentes": [
+   {
+    "nombre": "Semanario Judicial de la Federación, jurisprudencia 273/2026 del Pleno de la Suprema Corte de Justicia de la Nación, registro digital 2033128",
+    "url": "https://sjf2.scjn.gob.mx/detalle/tesis/2033128"
+   },
+   {
+    "nombre": "Código Civil Federal, artículos 1913 y 1915, texto vigente publicado por la Cámara de Diputados",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf"
+   },
+   {
+    "nombre": "Ley Federal del Trabajo, artículo 502, texto vigente publicado por la Cámara de Diputados",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+   },
+   {
+    "nombre": "Código Civil del Estado de Jalisco, artículos 1390, 1391, 1411, 1427 y 1430, texto publicado por el Congreso del Estado de Jalisco con última modificación de 29 de octubre de 2026",
+    "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/C%C3%B3digos/Documentos_PDF-C%C3%B3digos/C%C3%B3digo%20Civil%20del%20Estado%20de%20Jalisco-101226.pdf"
+   }
+  ]
+ },
 {
   "m": "amparo",
   "titulo": "¿Pueden congelar su cuenta bancaria por un depósito que parece sospechoso? El estándar de prueba que fijó el Pleno de la Suprema Corte",
